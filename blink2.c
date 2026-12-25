@@ -16,7 +16,6 @@ int main(void)
             PORTC = (1 << i);
             _delay_ms(50);
         }
-
         PORTC = 0x00;
         _delay_ms(80);
 
@@ -24,15 +23,13 @@ int main(void)
         PORTB = 0xff;
             _delay_ms(300);
             PORTB = 0x00;
-            _delay_ms(300);
-        
+            _delay_ms(300);  
         //3rd ledBar
         for (int i = 5; i >= 0; i--)
         {
             PORTC = (1 << i);
             _delay_ms(100);
         }
-
         PORTC = 0x00;
         _delay_ms(30);
     }
