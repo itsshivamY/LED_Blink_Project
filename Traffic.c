@@ -15,19 +15,19 @@ int main(void)
         PORTC = 0x3F;
         PORTD = 0x00;
         PORTB = 0x00;
-        _delay_ms(3000);
+        _delay_ms(900);
 
         // 2nd LED BAR: D6-D13
         PORTC = 0x00;
         PORTD = (1 << PD6) | (1 << PD7);
         PORTB = 0x3F;
-        _delay_ms(3000);
+        _delay_ms(900);
 
         // 3rd LED BAR: D0-D5
         PORTC = 0x00;
         PORTD = 0x3F;
         PORTB = 0x00;
-        _delay_ms(3000);
+        _delay_ms(900);
     }
     return 0;
 }
